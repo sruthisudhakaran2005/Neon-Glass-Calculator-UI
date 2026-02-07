@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <style>
+        body{
+            background-color: aqua;
+             display: flex;
+             justify-content: center;
+             align-items: center;
+             height: 100vh;
+             margin: 0;
+        }
+        .calculator{
+            background-color: black;
+            width: 300px;
+            height: 400px;
+            border-radius: 30px;
+            padding: 20px 20px;
+            display: grid;
+        }
+        .display{
+            background-color:  #3c3c3c;
+            height:100px;
+            border-radius: 10px;
+        }
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            justify-items: center;
+        }
+
+        .btn{
+            width: 60px;
+            height: 60px;
+            background-color: #272626;
+            border-radius: 50%;
+        }
+        .btn.white{
+             background-color: #ccc;
+        }
+        .btn.pink{
+            background-color:  #e253c5;
+            width:180px;
+            border-radius: 30px;
+             grid-column: span 2;
+        }
+        .btn.orange{
+            background-color: #f7931a;
+        }
+
+    </style>
+</head>
+<body>
+  <div class="calculator">
+    <div class="display">
+         </div>
+        <div class="buttons">
+            <div class="btn"></div>
+            <div class="btn white"></div>
+            <div class="btn orange"></div>
+             <div class="btn white"></div>
+             <div class="btn white"></div>   
+            <div class="btn orange"></div>
+            <div class="btn pink"></div>
+            <div class="btn orange"></div>
+        </div>
+  </div>
+</body>
+</html>
+
+ <!-- app update -->
